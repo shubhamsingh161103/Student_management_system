@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
     web:
-       build:
+       build: myapp:latest
        command: gunicorn --bind 0.0.0.0.8000 Home.wsgi:application
        volumes:
           - .:/app
